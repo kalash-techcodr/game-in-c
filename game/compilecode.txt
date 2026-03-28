@@ -1,0 +1,2 @@
+gcc main0.c -o main -Iinclude -Llib -lraylib -lopengl32 -lgdi32 -lwinmm
+main
